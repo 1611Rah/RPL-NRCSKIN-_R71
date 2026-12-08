@@ -63,8 +63,13 @@ Aplikasi ini menggunakan database relasional dengan tabel-tabel utama berikut:
 
 ---
 
-## 🛠️ Teknologi & Lingkungan
+## 🛠️ Teknologi 
 
 * **Backend & Frontend:** PHP, HTML5, CSS3 (`assets/style.css`), Font Awesome
 * **Database:** MySQL / MariaDB (`nrcskin_db`)
 * **Server Lokal / Deployment:** XAMPP / Apache & Live Hosting (`nrcskin.43-130-228-96.sslip.io`)
+
+## AUTHOR
+* SITI RAHMAWATI
+* CHRISTINA MAYMIPAWATI
+* NAFA NUR AMELIA
